@@ -209,6 +209,20 @@ CloudSwap is a developer tooling project presented by the team for the Tech Conf
 
 This repository provides the privacy-protected public submission version of the project. It retains the core CloudSwap migration pipeline and its existing functionality while making the project available for public evaluation.
 
+## CloudSwap Alignment With The Hackathon Theme: Solve Local Problems with AI
+
+CloudSwap aligns with the Tech Conference Calabar Hackathon 2026 theme, **"Solve Local Problems with AI,"** by addressing a practical challenge faced by software developers and technology businesses: the complexity of migrating applications from Firebase to scalable Google Cloud infrastructure.
+
+For developers, startups, and growing technology businesses in Nigeria, building an application is only one part of the journey. As applications evolve, their backend architecture, database requirements, infrastructure, and deployment needs may also change. Migrating an established Firebase application can demand considerable engineering time and specialised cloud infrastructure knowledge, creating additional barriers for small development teams.
+
+CloudSwap applies AI-assisted, multi-agent automation to make this process more manageable.
+
+Its three specialised agents work together to analyse existing Firebase projects, transform supported application components, and validate migrated endpoints against the original implementation. Rather than treating migration as a collection of disconnected manual tasks, CloudSwap coordinates the process through a single workflow.
+
+By reducing repetitive migration work and helping developers identify behavioural discrepancies before deployment, CloudSwap aims to make modern cloud infrastructure more accessible to development teams and technology businesses.
+
+**Our contribution to the theme:** Applying AI agent orchestration to a real software engineering challenge, helping developers spend less time on complex migration tasks and more time building useful technology solutions.
+
 
 ## AI Tools Disclosure
 
