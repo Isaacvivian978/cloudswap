@@ -237,7 +237,7 @@ The project's Architect, Transpiler, and QA Shadow are part of CloudSwap's own a
 CloudSwap was developed and presented by:
 
 - Vivian Isaac
-- Kextraco
+- Samuel Bassey
 - Praise
 
 
