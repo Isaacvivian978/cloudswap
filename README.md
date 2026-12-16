@@ -84,7 +84,7 @@ Supported operating systems:
 
 CloudSwap follows a coordinated migration pipeline:
 
-1. **Trigger the migration:** Start the CloudSwap Master Migration workflow using the `/cloudswap` command.
+1. **Trigger the migration:** Start the CloudSwap Master Migration workflow using the `/cloudswap` command in your agent manager chat.
 2. **Analyse the project:** The Architect examines Firebase configurations, authentication integrations, database structures, and source files.
 3. **Plan the migration:** The Architect establishes the migration map and identifies the required Google Cloud equivalents.
 4. **Transform the application:** The Transpiler rewrites supported Firebase integrations, database models, queries, and backend functions.
@@ -139,9 +139,9 @@ The initializer automatically:
 After installation:
 
 1. Open your Firebase project in Antigravity IDE.
-2. Locate the configured CloudSwap workflow.
-3. Run `/cloudswap`.
-4. Initiate the CloudSwap Master Migration workflow.
+2. Locate agent manager chat in antigravity IDE.
+3. Type and send `/cloudswap`.
+4. It Initiate the CloudSwap Master Migration workflow.
 5. Allow the agents to analyse, transform, and validate the project.
 6. Review the generated migration and verification reports.
 
@@ -205,11 +205,10 @@ The primary migration engine source code is maintained separately in a private r
 
 ## Hackathon Development
 
-CloudSwap is an existing developer tooling project presented by the team for the Tech Conference Calabar Hackathon 2026.
+CloudSwap is a developer tooling project presented by the team for the Tech Conference Calabar Hackathon 2026.
 
 This repository provides the privacy-protected public submission version of the project. It retains the core CloudSwap migration pipeline and its existing functionality while making the project available for public evaluation.
 
-The hackathon submission should be understood in the context of the team's work during the competition sprint, rather than as a claim that the original project was conceived during the sprint.
 
 ## AI Tools Disclosure
 
@@ -224,8 +223,9 @@ The project's Architect, Transpiler, and QA Shadow are part of CloudSwap's own a
 CloudSwap was developed and presented by:
 
 - Vivian Isaac
-- Praise
 - Kextraco
+- Praise
+
 
 ## Licence
 
